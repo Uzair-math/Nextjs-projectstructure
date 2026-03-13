@@ -1,7 +1,7 @@
 "use client";
 
 import Container from "../../../components/Container";
-import data from "../../data/posts.json";
+import data from "../../../data/posts.json";
 import { useState, use } from "react";
 // import Image from "../../../assets/img (19).webp"
 // import Image from 'next/image';

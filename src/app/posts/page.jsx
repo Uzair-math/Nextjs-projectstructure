@@ -1,4 +1,4 @@
-import PostCardComponent from "../ui/card"
+import PostCardComponent from "../../components/ui/card"
 // import { Card } from "react-bootstrap"
 import React from 'react'
 

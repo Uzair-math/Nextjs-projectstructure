@@ -3,7 +3,7 @@
 import { Container } from 'react-bootstrap';
 // import Button from 'react-bootstrap/Button';
 // import Card from 'react-bootstrap/Card';
-import data from '../data/posts.json'
+import data from '../../data/posts.json'
 import Link from 'next/link';
 
 import styles from "../../styles/header.module.css"
