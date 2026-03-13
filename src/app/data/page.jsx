@@ -1,6 +1,12 @@
-export default async function DataPage() {
-  const res = await fetch("http://localhost:3000/api/products");
-  const { products } = await res.json();
+"use client";
+
+import { useProducts } from "../../hooks/useProducts";
+
+export default function DataPage() {
+  const { products, loading, error } = useProducts();
+
+  if (loading) return <p className="text-center mt-5">Loading...</p>;
+  if (error) return <p className="text-center mt-5 text-danger">{error}</p>;
 
   return (
     <div className="container py-5">
