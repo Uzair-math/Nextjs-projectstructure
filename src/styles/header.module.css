@@ -1,0 +1,11 @@
+.posting{
+    border: 2px solid red;
+}
+
+.removeunderline li a{
+    text-decoration: none;
+    color: black;
+}
+.underline p a{
+    text-decoration: none;
+}

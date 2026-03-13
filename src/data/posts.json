@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "Post One",
+    "description": "This is the description for the first post. It is just dummy content.",
+    "image": "https://sb.kaleidousercontent.com/67418/1920x1100/3a96a6f97b/transparent.png"
+  },
+  {
+    "id": 2,
+    "name": "Post Two",
+    "description": "This is the description for the second post. It is just dummy content.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSYNBvQaMx9XiKbBq_fU8jcfhzS_JDKrXN9qQ&s"
+  },
+  {
+    "id": 3,
+    "name": "Post Three",
+    "description": "This is the description for the third post. It is just dummy content.",
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQyDezfwnIzqKhwFm5190yOm4kgC0iIvgICYg&s"
+  }
+]
